@@ -16,6 +16,7 @@ FetchContent_MakeAvailable(googletest)
 
 add_library(${CMAKE_PROJECT_NAME}_lib src/replace.cpp)
 add_executable(${CMAKE_PROJECT_NAME}_exe main.cpp)
+target_link_libraries(${CMAKE_PROJECT_NAME}_exe ${CMAKE_PROJECT_NAME}_lib)
 
 # Добавление тестов
 enable_testing()
